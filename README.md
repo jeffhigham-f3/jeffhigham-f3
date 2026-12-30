@@ -2,7 +2,7 @@
 # Agentic Builder · AI Enablement Engineer · Head of Mobile · Flutter · React Native
 
 ## About
-I have been building mobile products people love to use for more than 15 years. Along the way, I have taken ideas from first prototype through acquisition, and some through IPO. In the past, I worked as an individual contributor, agency founder, and product and engineering leader alongside some of the best designers and developers around, hand-chiseling features into existence.
+I have been building mobile products people love to use for more than 15 years. Along the way, I have taken ideas from first prototype through [acquisition](https://labusinessjournal.com/news/weekly-news/verb-purchases-sound-concepts/), and some (through IPO)[https://finance.yahoo.com/news/verb-technology-company-inc-announces-123000420.html?guccounter=1]. In the past, I worked as an individual contributor, agency founder, and product and engineering leader alongside some of the best designers and developers around, hand-chiseling features into existence.
 
 Today, I work primarily with [teams of AI agents](https://github.com/jeffhigham-f3/agent-team-skill), still building toward the same goal: shipping faster with measurable results and the same craftsmanship we once chiseled out by hand. Moving from teams of people to teams of agents seemed more natural than I was expecting. I realized early on that working with agents is a lot like working with people. Both do their best work when there are clear guidelines on what is being built, who owns what, and what success looks like.
 
