@@ -6,7 +6,7 @@ I have been building mobile products people love to use for more than 15 years. 
 
 Today, I work primarily with [teams of AI agents](https://github.com/jeffhigham-f3/agent-team-skill), still building toward the same goal: shipping faster with measurable results and the same craftsmanship we once chiseled out by hand. Moving from teams of people to teams of agents seemed more natural than I was expecting. I realized early on that working with agents is a lot like working with people. Both do their best work when there are clear guidelines on what is being built, who owns what, and what success looks like.
 
-In my day-to-day work, AI agents handle almost everything, including product, design, architecture, and implementation. They also review every code change and run the build and release process. I still love working with people, but the work is changing. And to be honest, the future looks really exciting.
+In my [day-to-day work](https://linkedin.com/in/jeffhigham), AI agents handle almost everything, including product, design, architecture, and implementation. They also review every code change and run the build and release process. I still love working with people, but the work is changing. And to be honest, the future looks really exciting.
 
 
 
