@@ -1,16 +1,14 @@
 
-# Senior Developer · Mobile & Full-Stack | Flutter · React Native · IOS · TypeScript · AWS · GCP · Firebase · HealthKit · Wearables · BlueTooth
+# Agentic Builder · AI Enablement Engineer · Head of Mobile · Flutter · React Native
 
 ## About
-I’m a Senior Software Engineer and mobile expert with leadership experience who specializes in taking products from idea to MVP and then from MVP to scale. Over the past decade, I’ve delivered cross-platform apps and cloud backends across healthcare, fitness, SaaS, and consumer products, with expertise spanning Flutter, React Native, Node, AWS, and Google Cloud. I am available for full-time placement, contract, or freelance roles.
+I have been building mobile products people love to use for more than 15 years. Along the way, I have taken ideas from first prototype through acquisition, and some through IPO. In the past, I worked as an individual contributor, agency founder, and product and engineering leader alongside some of the best designers and developers around, hand-chiseling features into existence.
 
-With over a decade of experience delivering mobile applications and cloud-native platforms, I specialize in taking products from idea to MVP and then scaling them to enterprise-ready systems. My work consistently strikes a balance between speed, reliability, and maintainability, enabling teams to ship high-quality products quickly and sustainably.
+Today, I work primarily with teams of AI agents, still building toward the same goal: shipping faster with measurable results and the same craftsmanship we once chiseled out by hand. Moving from teams of people to teams of agents seemed more natural than I was expecting. I realized early on that working with agents is a lot like working with people. Both do their best work when there are clear guidelines on what is being built, who owns what, and what success looks like.
 
-I lead engineering teams and guided architecture across both startups and hyper-growth organizations. In those roles, I designed frameworks and tooling that solved immediate product needs while creating leverage for future development. My background includes building cross-platform mobile apps used by hundreds of thousands of users, architecting secure cloud backends on AWS and Google Cloud, and implementing compliant data systems in regulated industries like healthcare.
+In my day-to-day work, AI agents handle almost everything, including product, design, architecture, and implementation. They also review every code change and run the build and release process. I still love working with people, but the work is changing. And to be honest, the future looks really exciting.
 
-I practice continual improvement and adaptation as a core part of my career growth, actively incorporating modern AI-assisted workflows tactically to help accelerate delivery and reduce repetitive tasks. Using AI increases productivity and allows me to focus more on architecture, problem-solving, and building features that matter — without compromising code quality.
 
-Just as importantly, I promote growth-centered team cultures where collaboration and mentorship thrive. I believe the best outcomes happen when strong engineering practices align with healthy team dynamics.
 
 ## Highlights
 - *Delivered* production-ready mobile apps in direct sales, online shopping, renewable energy, healthcare, fitness, B2B SaaS and consumer markets, serving 500K+ users with custom device integrations, subscription management, and responsive cross-platform UIs.
